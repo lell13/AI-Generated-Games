@@ -30,4 +30,4 @@ These are functional regression tests, not evidence that every country is balanc
 
 ## Delivery state
 
-Local review build only. No GitHub push or website deployment was performed as part of this revision. The prior v0.1 files are preserved.
+The local base was reviewed and approved by Luis for GitHub on 12 September 2026. It is now named **C&C Europe 1444**, the first edition of **Crown & Conquest**. Naming changes preserve the browser save key. No separate website deployment is included. The prior v0.1 files remain preserved locally.

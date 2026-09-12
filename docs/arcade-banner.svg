@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">Games by Luis</title><desc id="desc">Small games. Big experiments. Strategy, arcade and exploration.</desc>
+<rect width="1200" height="340" fill="#172830"/><path d="M0 8H1200" stroke="#d2b574" stroke-width="8"/>
+<g fill="#eee5ca" font-family="Georgia,serif"><text x="64" y="110" font-size="48">Games by Luis</text><text x="64" y="173" font-size="32" fill="#d2b574">Small games. Big experiments.</text></g>
+<text x="66" y="225" font-family="Arial,sans-serif" font-size="18" fill="#b6c5c3">A browser-game collection by Luis</text><text x="66" y="284" font-family="Arial,sans-serif" font-size="13" letter-spacing="3" fill="#b6c5c3">STRATEGY / ARCADE / EXPLORATION</text>
+<g transform="translate(850 74)"><path d="M0 58L20 93H116L136 58L101 73L68 30L35 73Z" fill="#d2b574"/><path d="M21 105H115" stroke="#d2b574" stroke-width="9"/><path d="M177 44H225V92H201V140H153V188H105" fill="none" stroke="#81a695" stroke-width="22" stroke-linejoin="round"/><rect x="219" y="38" width="4" height="4" fill="#172830"/><rect x="41" y="170" width="20" height="20" fill="#d78569"/><path d="M0 216H264" stroke="#53676a"/></g></svg>

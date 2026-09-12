@@ -1,14 +1,16 @@
-# Crown & Provinces
+# C&C Europe 1444
 
-## The Sovereign's Atlas — v0.2
+## Crown & Conquest · First regional edition · v0.2
 
 A compact, original grand-strategy sandbox inspired by the strategic structure of **Europa Universalis III: Divine Wind**. This is an independent browser prototype, not a recreation of Paradox's game or an affiliated product.
 
 **November 1444 → November 1644 · 150 provinces · 61 playable states · one offline HTML file.**
 
+Part of **Crown & Conquest**, a series planned around different regions and historical periods. This is the first playable edition.
+
 ### Play
 
-Download `Crown & Provinces v0.2.html` from the repository root and open it in a modern browser. There are no accounts, runtime downloads, paid APIs or token costs.
+Download `C&C Europe 1444.html` from the repository root and open it in a modern browser. There are no accounts, runtime downloads, paid APIs or token costs.
 
 The campaign begins paused. Standard speed advances one month every 600 milliseconds: 24 minutes of unpaused simulation, leaving roughly six minutes for decisions in a 30-minute session. Pausing, event decisions, browser throttling and device performance can lengthen this; it is a pacing target, not a fixed timer.
 

@@ -38,7 +38,7 @@ fs.writeFileSync(path.join(root,'map-data.js'),'const GEOGRAPHY = '+JSON.stringi
 let html=fs.readFileSync(path.join(root,'index.html'),'utf8');
 html=html.replace('<link rel="stylesheet" href="style.css">',()=>'<style>'+fs.readFileSync(path.join(root,'style.css'),'utf8')+'</style>');
 for(const f of ['data.js','map-data.js','engine.js','ui.js'])html=html.replace(`<script src="${f}"></script>`,()=>'<script>'+fs.readFileSync(path.join(root,f),'utf8').replaceAll('</script','<\\/script')+'</script>');
-fs.writeFileSync(path.join(root,'..','Crown & Provinces v0.2.html'),html);
+fs.writeFileSync(path.join(root,'..','C&C Europe 1444.html'),html);
 console.log(`Built standalone game: ${A.provinces.length} provinces; ${A.nations.length} states; ${(Buffer.byteLength(html)/1024).toFixed(0)} KB`);
 fs.writeFileSync(path.join(root,'tools','adjacency.json'),JSON.stringify(adj));
 fs.writeFileSync(path.join(root,'tools','geometry.json'),JSON.stringify({cells:map.cells,pts}));
